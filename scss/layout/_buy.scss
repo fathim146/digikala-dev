@@ -1,0 +1,27 @@
+.buy {
+  &__content {
+    &-col {
+      @include Responsive(tablet) {
+        border: none !important;
+      }
+      @include Responsive(phoneL) {
+        border-bottom: 1px $gray solid !important;
+      }
+    }
+    &-img {
+      @include Responsive(tablet) {
+        width: 60% !important;
+      }
+    }
+    &-items {
+      @include Responsive(phoneL) {
+        border: none !important;
+      }
+    }
+    &-item {
+      @include Responsive(phoneL) {
+        border: none !important;
+      }
+    }
+  }
+}

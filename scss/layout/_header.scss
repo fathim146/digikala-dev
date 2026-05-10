@@ -1,0 +1,45 @@
+.header {
+  box-shadow: 0 0 1.2rem rgba(0, 0, 0, 0.3);
+  &__baner {
+    @include Responsive(tablet) {
+      min-height: 40px;
+      object-fit: cover;
+    }
+  }
+  &__search {
+    &-box {
+      @include Responsive(tablet) {
+        width: 100%;
+      }
+    }
+    &-input {
+      outline: none;
+      width: 40rem;
+      @include Responsive(tablet) {
+        width: 100%;
+        padding: 2.5rem !important;
+      }
+      &-box {
+        @include Responsive(tablet) {
+          width: 100%;
+        }
+      }
+    }
+    &-icon {
+      right: 1rem;
+      top: 1.5rem;
+      @include Responsive(tablet) {
+        top: 50%;
+        transform: translateY(-50%);
+        right: 1.5rem;
+        width: 2.5rem;
+        height: 2.5rem;
+      }
+    }
+    &-line {
+      width: 0.2rem;
+      height: 2.5rem;
+      background-color: $gray;
+    }
+  }
+}

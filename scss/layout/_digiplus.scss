@@ -1,0 +1,20 @@
+.digiplus {
+  &__content {
+    @include Responsive(tablet) {
+      border-radius: 0 !important;
+    }
+    &-img {
+      @include Responsive(tablet) {
+        position: static !important;
+      }
+    }
+    &-pic {
+      @include Responsive(tablet) {
+        width: 50% !important;
+      }
+      @include Responsive(phoneL) {
+        width: 75% !important;
+      }
+    }
+  }
+}

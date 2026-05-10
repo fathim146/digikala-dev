@@ -1,0 +1,23 @@
+.mostsell {
+  &__content {
+    @include Responsive(tablet) {
+      border: none !important;
+    }
+
+    &-item {
+      @include Responsive(tablet) {
+        width: 50% !important;
+      }
+      @include Responsive(phone) {
+        width: 100% !important;
+      }
+      min-width: 300px !important;
+    }
+
+    &-text {
+      @include Responsive(tablet) {
+        position: static !important;
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+.suggest {
+  &__content {
+    @include Responsive(tabletL) {
+      cursor: grab;
+    }
+    &-item {
+      min-width: 15rem;
+    }
+  }
+}

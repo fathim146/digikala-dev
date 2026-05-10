@@ -1,0 +1,35 @@
+.story {
+  cursor: grab;
+  &__item {
+    width: 8.5rem;
+    height: 8.5rem;
+    padding: 0.3rem;
+    @include Responsive(phoneL) {
+      width: 10.5rem;
+      height: 10.5rem;
+    }
+    @include Responsive(phone) {
+      width: 12.5rem;
+      height: 12.5rem;
+    }
+  }
+  &__text {
+    max-width: 8.5rem;
+    @include lineBreak();
+  }
+  &__btn {
+    width: 4rem;
+    height: 4rem;
+    border-radius: 100%;
+    background-color: $white;
+    color: $subtitle;
+    border: 1px solid $subtitle;
+    @include Responsive(tablet) {
+      display: none;
+    }
+  }
+  &__btn > svg {
+    width: 50%;
+    height: 50%;
+  }
+}

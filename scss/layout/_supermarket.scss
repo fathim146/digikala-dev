@@ -1,0 +1,17 @@
+.supermarket {
+  &__content {
+    &-pic {
+      @include Responsive(phone) {
+        width: 100%;
+      }
+    }
+  }
+  &__item {
+    width: 6rem;
+    height: 6rem;
+    @include Responsive(phone) {
+      width: 8rem;
+      height: 8rem;
+    }
+  }
+}
